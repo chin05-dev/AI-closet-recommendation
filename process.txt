@@ -16,7 +16,7 @@ You need a dataset. Since you're using an e-commerce website, you'll need access
    * Color
    * Pattern
    * Fabric
-   * Style (casual, formal, athleisure, etc.)
+   * Style (casual, formal,  athleisure, etc.)
    * Price (useful for filtering recommendations)
  * Outfit data (optional but highly recommended): The best way to train a model to understand "good outfits" is to show it many examples of them. You could scrape public datasets of outfits or use images from fashion blogs, lookbooks, or even social media.
 Phase 2: Model Architecture (The "AI" part)
